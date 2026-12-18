@@ -1,0 +1,10 @@
+# Generated reports and disposable lab workspace
+sandbox/
+
+# Private evidence and secrets
+**/evidence/private/
+.env
+.env.*
+*.pem
+*.key
+*.tmp
